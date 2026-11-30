@@ -55,7 +55,7 @@
 > - 🌅 **Insignia 3D "Gran Madrugón · Ofertas"** CHP (estilo render de Cinema 4D como la referencia "Dia de Oferta": letras gruesas tipo Montserrat, aro de vidrio y sol; hecha en Higgsfield con el logo CHP oficial encima; 4 variantes PNG sin fondo: `impresos/gran-madrugon/final/`)
 > - 📱 **Black Friday CHP en historia** (el post 1080 × 1350 adaptado a 1080 × 1920: Higgsfield pinta solo las franjas de arriba y abajo y el diseño original va encima píxel a píxel: `impresos/black-friday-historia/`; y la **historia animada** en video, 16 s: capas sacadas de Illustrator, armada al compás con música real y cierre "¡TE ESPERAMOS!" con Pancho, logo, web y sedes: composición `BlackFridayHistoria` en `video/`)
 > - 🏆 **Titular 3D "PRIMA QUE MADRUGA"** (estilo "Grand Opening": dorado y plata con bisel azul; con contenedor dorado y solo texto, sin fondo, hecho en Higgsfield: `impresos/prima-que-madruga/final/`)
-> - 📣 **Pieza "¡Prepárate! Prima que madruga"** (post 1080 × 1350 e historia 1080 × 1920: fondo azul oscuro, titular 3D, recibo 3D con "ESPÉRALA MUY PRONTO" en Montserrat y logo CHP oficial: `node impresos/prima-que-madruga/pieza/render.js`)
+> - 📣 **Pieza "¡Alista tu prima!"** (post 1080 × 1350 e historia 1080 × 1920: fondo azul oscuro, titular 3D "¡ALISTA TU PRIMA!" hecho en Higgsfield, "En" + logo CHP grande y centrado, "estamos preparando algo especial para ti" y recibo 3D con "¡DESCÚBRELO MUY PRONTO!" en Montserrat: `node impresos/prima-que-madruga/pieza/render.js`; la anterior, "¡Prepárate! Espérala muy pronto", quedó en `pieza-v3-esperala.html`)
 >
 > 🧰 **Utilidades**
 > - 🎙️ **Transcripción** de videos con Whisper, en local (`node transcribir.js`)
