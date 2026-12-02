@@ -75,6 +75,20 @@
 > `CLAUDE.md` (`pruebas`, `portafolio carpeta`, `plataforma-tareas` y `daniel YT`) y en
 > `COPIA-USB\CLAUDE.md`.
 
+> **Regla de Daniel para imágenes con IA (2 dic 2026): nada de estilo "plasticoso y redondeado".**
+> "No quiero volver a ver ese estilo plasticoso redondeado que grita inteligencia artificial por todos lados; las
+> referencias que yo te pase debes analizarlas y armar un prompt para conseguir justamente lo que busco, no
+> simplemente adjuntárselo a la IA y ya está." En cada imagen hecha con IA (Higgsfield u otra):
+> 1. **Analiza la referencia** antes de generar: tipografía (familia parecida, peso, ancho), bordes (bisel de arista
+>    viva o redondeado), perspectiva y ángulo de cámara, extrusión, materiales, luz, colores, composición y proporciones.
+> 2. **Escribe un prompt detallado** con esos rasgos, más negativos explícitos ("no inflated/bubbly letters, no glossy
+>    plastic, no rounded toy-like edges, no generic AI 3D look"). La referencia se adjunta además del prompt, no en vez de él.
+> 3. Para **cambiar algo de una referencia** (un texto, quitar un elemento), **edítala con Seedream 5.5** en vez de
+>    recrearla. GPT Image 2.6 (alta y 4K) es para cosas nuevas.
+> 4. **Compara con la referencia antes de mostrar.** Si se ve plástico o genérico, rehazlo sin enseñarlo, y revisa que
+>    los PNG sin fondo sean 100 % opacos (GPT y Seedream los entregan translúcidos).
+> 5. Al entregar, dile a Daniel en una o dos líneas qué rasgos de la referencia buscaste.
+
 > **Puesta a punto automática (para Claude):** al empezar un chat nuevo, antes de
 > trabajar, revisa que este PC tenga todo lo que usan los proyectos e **instala lo que
 > falte sin preguntarle a Daniel** (él lo autorizó así: no quiere tener que decir qué
