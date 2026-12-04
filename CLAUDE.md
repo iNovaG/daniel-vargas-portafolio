@@ -56,6 +56,7 @@
 > - 📱 **Black Friday CHP en historia** (el post 1080 × 1350 adaptado a 1080 × 1920: Higgsfield pinta solo las franjas de arriba y abajo y el diseño original va encima píxel a píxel: `impresos/black-friday-historia/`; y la **historia animada** en video, 16 s: capas sacadas de Illustrator, armada al compás con música real y cierre "¡TE ESPERAMOS!" con Pancho, logo, web y sedes: composición `BlackFridayHistoria` en `video/`)
 > - 🏆 **Titular 3D "PRIMA QUE MADRUGA"** (estilo "Grand Opening": dorado y plata con bisel azul; con contenedor dorado y solo texto, sin fondo, hecho en Higgsfield: `impresos/prima-que-madruga/final/`)
 > - 📣 **Pieza "¡Alista tu prima!"** (post 1080 × 1350 e historia 1080 × 1920 al estilo de la referencia "11.11 PROMO": titular 3D "¡ALISTA TU PRIMA!" sobre una cinta 3D amarilla, tarjeta crema con "En" + logo CHP, "ALGO ESPECIAL" gigante con círculo "PARA TI", botón "¡DESCÚBRELO MUY PRONTO!", y cupones, regalo y monedas 3D de Higgsfield: `node impresos/prima-que-madruga/v5-referencia/render.js`; la anterior, de fondo azul con el recibo, en `impresos/prima-que-madruga/pieza/`)
+> - 🏬 **Mobiliario de Caneyes a la marca CHP** (los ambientes de Corona del Excel "COTIZACIÓN CHP POR SEDES", solo Caneyes: cada mesa de Illustrator emparejada por medidas, las vacías diseñadas por script con tu estilo de BAÑOS y TU MEJOR ALIADO y 6 ambientes nuevos de Higgsfield; faltan las mesas de 297 × 100 y 455 × 100: `impresos/caneyes-chp/`)
 >
 > 🧰 **Utilidades**
 > - 🎙️ **Transcripción** de videos con Whisper, en local (`node transcribir.js`)
