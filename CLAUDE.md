@@ -70,7 +70,7 @@
 > 🌐 **Apps y webs**
 > - 💰 **Bolsillo**, tu app de finanzas personales: https://bolsillo-two.vercel.app (`pruebas/finanzas/`)
 > - 🧑‍💻 **Portafolio**: https://daniel-vargas-portafolio.vercel.app (`portafolio carpeta/`)
-> - ✅ **Plataforma de tareas** del equipo: https://plataforma-tareas.vercel.app (`plataforma-tareas/`)
+> - ✅ **Plataforma de tareas** del equipo: https://plataforma-tareas-pi.vercel.app (`plataforma-tareas/`)
 > - 🤖 **Asesor virtual CHP** (chatbot de ventas, en desarrollo por hitos): `C:\Proyectos\chp-asesor-virtual`
 > - 📊 **CHP Métricas** (dashboard de Facebook, Instagram y pauta; prototipo con datos de ejemplo): `C:\Proyectos\chp-metricas`
 >
