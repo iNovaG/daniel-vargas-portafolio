@@ -28,7 +28,7 @@
 > Tú no escribes contraseñas: él completa el inicio de sesión en el navegador.
 
 > **Recordatorio para Claude (herramientas):** al empezar un chat nuevo, en cualquiera
-> de los proyectos de Daniel (y en la raíz de la COPIA-USB o de su copia en OneDrive),
+> de los proyectos de Daniel (y en la raíz de `D:\USER\DANIEL` o de su copia en OneDrive),
 > justo después del recordatorio del correo, muéstrale a Daniel esta lista para que
 > tenga presente qué tiene y qué puede pedir:
 >
@@ -40,7 +40,7 @@
 >   - *Elegantes:* **Ruitoque en la Expo Show** (cierre negro CHP Centro de Diseño y Construcción) y el **antes y después de una obra de CHP Centro de Diseño y Construcción** (fachada, parqueadero y terraza: el antes en fotos apagadas y una línea dorada que descubre el después, al compás) y el **teaser "Estamos en obra, espera el cambio"** de CHP Centro de Diseño y Construcción (un baño en demolición con sello EN OBRA, barridos dorados y frases nuevas, con música real)
 >   - *Corporativos e institucionales:* **video oficial Expo Show 2026**, **Cámara de Comercio de Bucaramanga en la Expo Show** (informativo), **Camacol Santander en la Expo Show** (corporativo, con su logo y colores; dos: la invitación y el del primer día, "ya abrió sus puertas"), **ESSA en la Expo Show** (corporativo, programa Somos), **Canal Obras** (Congreso de Propiedad Horizontal y **Don Edgar** invitando al gremio de la construcción y a los administradores de propiedad horizontal), **"Repintando Sueños"** (social, colegio), **Fundación Paticas al Rescate en la Expo Show** (social, perritos y gaticos) y el reel del showroom
 >   - *Piezas:* vallas animadas Expo Show 7 (vertical, ENTRADA GRATIS, horizontal y rectangular), la **valla isla "Tu mejor aliado"** animada (2400 × 960, 20 s), la **valla amarilla "Tu aliado"** animada (2400 × 960, 20 s: el arte vertical amarillo con Pancho, el logo CHP azul, el WhatsApp y la web, en horizontal), las **vallas Black Days CHP** animadas (2400 × 960 y 400 × 410, 20 s; "#PRE-BLACKDAYSCHP" y "HASTA 80% DCTO", con el logo BLACK DAYS dorado y "válido del 19 al 28 de noviembre" y el **banner Black Days para la portada de chp.com.co** (1760 × 432 o 3520 × 864 en computador y 1080 × 1080 en celular), la plantilla **"Marca presente"** (1080 × 1350, cambia solo el logo), el **showroom para pantalla LED de 512 × 256** (recortado o completo) y **cualquier carpeta de videos a 512 × 256** (`node adaptar-led.js`: verticales con lados desenfocados, horizontales llenando; ya están los 95 de Ruitoque, cocinas y BBQ, Adhemax y Naturaleza), 13 **videos de marca CHP y Expo para la LED** (motion graphics del logo CHP con o sin Pancho y de la Expo, con lema y fondo plano azul o amarillo; los de la Expo "de fiesta" con banderines, confeti y marcas) y el logo Expo Show animado
-> - ✂️ **Videos UGC "Reseña UGC"** (TikTok Shop): me pasas el zip del crudo y sale editado: cortes secos desde la primera palabra, subtítulos en su idioma, clics y brillos, y gráficos que nunca tapan a la persona. Los finales, uno por carpeta, en `D:\USER\DESCARGAS\UGC videos` (`pruebas/ugc/`, **paso a paso en `ugc/COMO-EDITAR.md`**)
+> - ✂️ **Videos UGC "Reseña UGC"** (TikTok Shop): me pasas el zip del crudo y sale editado: cortes secos desde la primera palabra, subtítulos en su idioma, clics y brillos, y gráficos que nunca tapan a la persona. Los finales, uno por carpeta, en `D:\USER\DANIEL\mis-proyectos\UGC videos` (`pruebas/ugc/`, **paso a paso en `ugc/COMO-EDITAR.md`**)
 > - 🎞️ **Shorts virales "¿Y si…?"** (tu canal personal): con `/content-factory` de Higgsfield, estilo Grain Primary; ya van 10 con guion y fuentes, del oxígeno al Everest hundido en la fosa de las Marianas (`daniel YT/`, repo privado `iNovaG/shorts-que-pasaria-si`, guía en su `LEEME.md`)
 >
 > 📄 **Catálogos e impresos CHP**
@@ -74,11 +74,11 @@
 > - 🤖 **Asesor virtual CHP** (chatbot de ventas, en desarrollo por hitos): `C:\Proyectos\chp-asesor-virtual`
 > - 📊 **CHP Métricas** (dashboard de Facebook, Instagram y pauta; prototipo con datos de ejemplo): `C:\Proyectos\chp-metricas`
 >
-> 💾 **Respaldo**: GitHub (cuenta `iNovaG`, repos privados) + `COPIA-USB` (al terminar cada cambio) + tu **OneDrive personal** (`cosassupernovag@gmail.com`, carpeta `COPIA-USB`, todos los días a las 4:30 p. m.). Nunca en el OneDrive de CHP.
+> 💾 **Respaldo**: GitHub (lo de CHP en `CHPCF` con espejo en `iNovaG`; lo personal en `iNovaG`) + tu carpeta personal `D:\USER\DANIEL` (la subes a mano a tu OneDrive personal; lo nuevo de cada día queda en `NUEVO-SUBIR`). Nunca en el OneDrive de CHP.
 >
 > Si se agrega, se renombra o se retira algo, actualiza esta lista en los cuatro
 > `CLAUDE.md` (`pruebas`, `portafolio carpeta`, `plataforma-tareas` y `daniel YT`) y en
-> `COPIA-USB\CLAUDE.md`.
+> `D:\USER\DANIEL\CLAUDE.md`.
 
 > **Regla de Daniel para imágenes con IA (2 dic 2026): nada de estilo "plasticoso y redondeado".**
 > "No quiero volver a ver ese estilo plasticoso redondeado que grita inteligencia artificial por todos lados; las
@@ -124,12 +124,11 @@
 
 > **Regla de Daniel: al terminar cualquier cambio, en cualquier proyecto**, sin que
 > él lo pida: 1) `git commit` + `git push`, y 2) actualiza la copia del USB con
-> `powershell -ExecutionPolicy Bypass -File "D:\USER\DESCARGAS\pruebas\actualizar-copia-usb.ps1"`
-> (copia los proyectos y los videos UGC terminados a `D:\USER\DESCARGAS\COPIA-USB` y
-> pone la fecha en su guía). Díselo en una línea al final: "Subido a GitHub y COPIA-USB actualizada".
+> `powershell -ExecutionPolicy Bypass -File "D:\USER\DANIEL\herramientas\actualizar-carpeta-daniel.ps1"`
+> (refresca `D:\USER\DANIEL`: copia de los proyectos CHP sin claves, diseños nuevos y memorias; lo cambiado queda en `D:\USER\DANIEL\NUEVO-SUBIR` para que Daniel lo suba a mano a su OneDrive personal, nunca al de CHP). Díselo en una línea al final: "Subido a GitHub y carpeta DANIEL al día".
 > **"Actualizar todo"** (Daniel, 26 oct 2026) es además: corregir la tabla y los textos de
-> `COPIA-USB\LEEME-PRIMERO.md` si cambió qué hay en un proyecto (el script solo pone la fecha),
-> copiar cada video UGC terminado a `D:\USER\DESCARGAS\UGC videos\<N>\`, y dejar escrito en
+> `D:\USER\DANIEL\LEEME-PRIMERO.md` si cambió qué hay en un proyecto,
+> copiar cada video UGC terminado a `D:\USER\DANIEL\mis-proyectos\UGC videos\<N>\`, y dejar escrito en
 > los archivos del proyecto (no solo en el chat) lo que se establezca con él, para que viaje.
 > Si el script no existe en esa ruta (otro PC), díselo en vez de inventar otra copia.
 
