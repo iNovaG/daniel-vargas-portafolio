@@ -68,6 +68,8 @@
 > - 🎙️ **Transcripción** de videos con Whisper, en local (`node transcribir.js`)
 > - 🧩 **Separar logos y vallas de Illustrator** en piezas para animarlas (`node separar-logo.js`)
 > - 🖌️ **Panel de Illustrator**: exportar mesas, crear mesas, incrustar imágenes (`pruebas/panel-illustrator/`)
+> - 🧊 **Renders 3D en Blender** de productos a escala real: modelo 3D sacado de las fotos con Higgsfield y escena armada por script (baldosa de 60 cm, luz y cámara reales); primera prueba con el sanitario Bali (`pruebas/blender/`)
+> - 🎬 **Skills de Remotion** instaladas para Claude y Codex (`.claude/skills` y `.agents/skills`): mejores prácticas, mapas animados con rutas, subtítulos y render
 >
 > 🌐 **Apps y webs**
 > - 💰 **Bolsillo**, tu app de finanzas personales: https://bolsillo-two.vercel.app (`pruebas/finanzas/`)
@@ -113,6 +115,7 @@
 > | `plataforma-tareas/node_modules` | `npm install` dentro de esa carpeta |
 > | Navegador de Remotion (`pruebas/video/node_modules/.remotion/`) | `npx remotion browser ensure` dentro de `pruebas/video` (~150 MB; va después del `npm install`) |
 > | Whisper (`pruebas/.whisper/ggml-medium.bin`) | `node transcribir.js --instalar` desde `pruebas` (~1,5 GB, tarda unos minutos: córrelo en segundo plano y sigue con lo que pidió Daniel) |
+> | Blender (`blender-launcher.exe` en `%LOCALAPPDATA%\Microsoft\WindowsApps`) | `winget install --id BlenderFoundation.Blender` (lo usa `pruebas/blender/`) |
 >
 > Si Windows pide permiso de administrador para un `winget`, avísale a Daniel que lo
 > acepte en la ventana que aparece. Si algo falla (sin internet, permisos), díselo en vez
